@@ -1,0 +1,17 @@
+# Visual Studio / build
+.vs/
+Debug/
+Release/
+x64/
+obj/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.user
+
+# Generated temporary files
+*.tmp
+~$*
